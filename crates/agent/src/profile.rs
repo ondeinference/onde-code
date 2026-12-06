@@ -12,7 +12,7 @@ use ed_acp::{
 };
 use serde_json::Value;
 
-use crate::auth::OndeAuth;
+use crate::auth;
 
 pub const INFO: AgentInfo = AgentInfo {
     name: "onde-code",
@@ -109,7 +109,7 @@ impl Profile for OndeCode {
     }
 
     fn auth(&self) -> Option<Arc<dyn AuthProvider>> {
-        Some(Arc::new(OndeAuth))
+        Some(Arc::new(auth::sign_in()))
     }
 
     fn toolsets(&self) -> Vec<Arc<dyn Toolset>> {
