@@ -37,11 +37,11 @@ without spawning a subprocess.
   `/setup` commands. `OndeCode::new()` includes `run_command`. `OndeCode::without_shell()` is for a
   host that cannot start processes. It drops `run_command` and tells the model so.
 - `INFO`, the agent's `AgentInfo`: name, display name, version and the `ONDE_CODE` env prefix.
-- `auth::OndeAuth`, the profile's `AuthProvider`. It offers the "Sign in with Onde" method, accepts
-  a key that already works from the environment or the stored file, and otherwise runs the browser
-  flow.
-- `browser_auth`, the flow behind it: a loopback redirect with PKCE against ondeinference.com. The
-  app key comes back through a one-time code and never appears in a URL.
+- `auth::sign_in()`, the profile's `AuthProvider`: `ed-acp`'s `OndeSignIn`, set up for Onde Code
+  with its icon. It offers the "Sign in with Onde" method, accepts a key that already works from
+  the environment or the stored file, and otherwise runs the browser flow: a loopback redirect with
+  PKCE against ondeinference.com. The app key comes back through a one-time code and never appears
+  in a URL.
 
 Inference goes to Onde Inference (`https://cloud.ondeinference.com/v1`, or `ONDE_BASE_URL`), or to
 any OpenAI API compatible endpoint when `ONDE_CODE_PROVIDER=openai`.
