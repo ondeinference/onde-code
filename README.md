@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/app-icon.jpg" alt="Onde Code" width="96">
+  <img src="./assets/app-icon.png" alt="Onde Code" width="96">
 </p>
 
 <h1 align="center">Onde Code</h1>
