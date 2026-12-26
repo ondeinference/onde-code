@@ -93,4 +93,4 @@ Onde Code is free and Apache-2.0. Create an Onde Inference app and get its key a
 
 ## License
 
-Apache-2.0. Copyright © 2026 Onde Inference
+Apache-2.0. Copyright © 2026 Seto Elkahfi (Onde Inference)

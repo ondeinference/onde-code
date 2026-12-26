@@ -19,7 +19,7 @@
     <PackageVersion>0.0.0-local</PackageVersion>
     <Version>$(PackageVersion)</Version>
     <Authors>Seto Elkahfi</Authors>
-    <Copyright>Copyright 2026 Splitfire AB</Copyright>
+    <Copyright>Copyright 2026 Seto Elkahfi</Copyright>
     <Description>Coding agent for fine-tuning, managing and deploying models on Onde Inference.</Description>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
