@@ -84,4 +84,4 @@ open one. [docs/development.md](docs/development.md) has the layout.
 
 Apache License 2.0. See [LICENSE](LICENSE).
 
-Copyright © 2026 Onde Inference
+Copyright © 2026 Seto Elkahfi (Onde Inference)
